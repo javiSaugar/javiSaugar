@@ -45,12 +45,6 @@ I'm constantly learning and improving my skills, especially in backend technolog
 
 ---
 
-## 📊 GitHub Stats
-
-![Javier's GitHub stats](https://github-readme-stats.vercel.app/api?username=TU_USUARIO&show_icons=true&theme=dark)
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=TU_USUARIO&layout=compact&theme=dark)
-
----
 
 ## 📫 Contact
 
