@@ -1,6 +1,6 @@
 # Hola, soy Javier Saugar 👋
 
-**Desarrollador Power Platform y C# (.NET) en [Minsait](https://www.minsait.com/)** · Madrid, España
+**Desarrollador Power Platform y C# (.NET)** · Madrid, España
 
 🏆 **1er premio del Hackathon Municipal de Alcorcón 2026**
 
